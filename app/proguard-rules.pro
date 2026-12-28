@@ -1,0 +1,4 @@
+-keep class com.kcx.sensitune.** { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class androidx.** { *; }
+-keepattributes *Annotation*
